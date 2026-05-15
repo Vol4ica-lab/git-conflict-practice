@@ -4,3 +4,5 @@
 - I like Netoligy
 - I have a cat
 - I like cold weather
+- I am a teacher
+
